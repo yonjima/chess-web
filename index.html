@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>シンプルチェス</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>シンプルチェス</h1>
+            <div id="game-info">
+                <div id="turn-display">白の手番</div>
+                <div id="game-mode">対人戦</div>
+            </div>
+        </header>
+        
+        <main>
+            <div id="board" class="chess-board"></div>
+        </main>
+        
+        <footer>
+            <button id="btnSettings" class="btn">設定</button>
+            <button id="btnNew" class="btn">新規ゲーム</button>
+            <button id="btnUndo" class="btn">戻す</button>
+        </footer>
+    </div>
+    
+    <!-- Settings Modal -->
+    <div id="settings-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>ゲーム設定</h2>
+            
+            <div class="setting-group">
+                <label>ゲームモード:</label>
+                <select id="game-mode-select">
+                    <option value="pvp">対人戦（2人プレイ）</option>
+                    <option value="cpu">CPU対戦</option>
+                </select>
+            </div>
+            
+            <div class="setting-group" id="cpu-settings" style="display: none;">
+                <label>CPU難易度:</label>
+                <select id="cpu-difficulty">
+                    <option value="easy">簡単</option>
+                    <option value="medium">普通</option>
+                    <option value="hard">難しい</option>
+                </select>
+            </div>
+            
+            <div class="setting-group" id="side-settings" style="display: none;">
+                <label>あなたの駒:</label>
+                <select id="player-side">
+                    <option value="w">白</option>
+                    <option value="b">黒</option>
+                </select>
+            </div>
+            
+            <div class="modal-buttons">
+                <button id="btnStartGame" class="btn btn-primary">ゲーム開始</button>
+                <button id="btnCancel" class="btn">キャンセル</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="main.js"></script>
+</body>
+</html>
